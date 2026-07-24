@@ -1,0 +1,32 @@
+{
+  "habitos": [
+    {
+      "id": 1,
+      "nome": "Beber 2L de água",
+      "meta_diaria": 8,
+      "unidade": "copos",
+      "icone": "agua"
+    },
+    {
+      "id": 2,
+      "nome": "Caminhar",
+      "meta_diaria": 30,
+      "unidade": "minutos",
+      "icone": "caminhada"
+    },
+    {
+      "id": 3,
+      "nome": "Dormir bem",
+      "meta_diaria": 8,
+      "unidade": "horas",
+      "icone": "sono"
+    },
+    {
+      "id": 4,
+      "nome": "Frutas e Vegetais",
+      "meta_diaria": 5,
+      "unidade": "porções",
+      "icone": "alimentacao"
+    }
+  ]
+}

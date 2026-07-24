@@ -1,0 +1,80 @@
+{
+  "questoes": [
+    {
+      "id": 1,
+      "tipo": "ME",
+      "enunciado": "Qual nutriente é a principal fonte de energia do corpo humano?",
+      "alternativas": ["a) Proteína","b) Gordura","c) Carboidrato","d) Vitamina"],
+      "resposta_correta": "c",
+      "peso": 10
+    },
+    {
+      "id": 2,
+      "tipo": "ME",
+      "enunciado": "Qual das opções abaixo é considerada uma atividade aeróbica?",
+      "alternativas": ["a) Levantamento de peso","b) Corrida","c) Flexão de braço","d) Prancha"],
+      "resposta_correta": "b",
+      "peso": 10
+    },
+    {
+      "id": 3,
+      "tipo": "ME",
+      "enunciado": "Quantos litros de água são recomendados por dia para um adulto saudável?",
+      "alternativas": ["a) 1 litro","b) 1,5 litro","c) 2 litros","d) 3 litros"],
+      "resposta_correta": "c",
+      "peso": 10
+    },
+    {
+      "id": 4,
+      "tipo": "VF",
+      "enunciado": "A recomendação da OMS é de pelo menos 150 minutos de atividade física moderada por semana.",
+      "resposta_correta": "V",
+      "peso": 5
+    },
+    {
+      "id": 5,
+      "tipo": "VF",
+      "enunciado": "Dormir menos de 6 horas por noite não tem impacto significativo na saúde metabólica.",
+      "resposta_correta": "F",
+      "peso": 5
+    },
+    {
+      "id": 6,
+      "tipo": "VF",
+      "enunciado": "O índice de massa corporal (IMC) é calculado dividindo o peso pela altura ao quadrado.",
+      "resposta_correta": "V",
+      "peso": 5
+    },
+    {
+      "id": 7,
+      "tipo": "ORDEM",
+      "enunciado": "Ordene as etapas corretas de uma sessão de treino:",
+      "itens": ["Aquecimento","Treino principal","Volta à calma","Hidratação pós-treino"],
+      "ordem_correta": [1,2,3,4],
+      "peso": 15
+    },
+    {
+      "id": 8,
+      "tipo": "ORDEM",
+      "enunciado": "Ordene as refeições de uma alimentação saudável ao longo do dia:",
+      "itens": ["Café da manhã","Lanche da manhã","Almoço","Jantar"],
+      "ordem_correta": [1,2,3,4],
+      "peso": 15
+    },
+    {
+      "id": 9,
+      "tipo": "ME",
+      "enunciado": "Qual vitamina é produzida pelo organismo com a exposição ao sol?",
+      "alternativas": ["a) Vitamina A","b) Vitamina B12","c) Vitamina C","d) Vitamina D"],
+      "resposta_correta": "d",
+      "peso": 10
+    },
+    {
+      "id": 10,
+      "tipo": "VF",
+      "enunciado": "Exercícios de resistência muscular ajudam a aumentar a densidade óssea.",
+      "resposta_correta": "V",
+      "peso": 5
+    }
+  ]
+}
